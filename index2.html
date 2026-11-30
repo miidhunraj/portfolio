@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Midhun Raj M — Security, cloud and AI</title>
+<meta name="description" content="Midhun Raj M, BCA student at Srinivas University, Mangaluru. AirGap, GDork, M1D WiFi Toolkit. Second place at Hackathon 1.0. Looking for a security internship.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f6f4ef;--ink:#1c1b19;--muted:#6c6860;--line:#dcd7cc;--accent:#35553f;
+  --serif:"Newsreader",Georgia,serif;--sans:"Hanken Grotesk",system-ui,sans-serif;
+  --pad:clamp(1.25rem,5vw,3rem);
+  color-scheme:light;
+}
+@media(prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--paper:#171614;--ink:#ece8df;--muted:#9a958a;--line:#33312c;--accent:#9dbba5;color-scheme:dark}
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{background:var(--paper);color:var(--ink);font:400 1rem/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--pad)}
+
+/* nav */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--paper);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:3.6rem}
+.mark{font:500 1.15rem var(--serif);text-decoration:none;letter-spacing:-.01em}
+nav ul{display:flex;gap:1.6rem;list-style:none;font-size:.9rem}
+nav a{text-decoration:none;color:var(--muted);padding:.4rem 0;transition:color .2s}
+nav a:hover{color:var(--ink)}
+#menu{display:none;background:none;border:1px solid var(--line);color:var(--ink);font:500 .85rem var(--sans);padding:.45rem .9rem;border-radius:2px;cursor:pointer}
+
+/* hero */
+.hero{padding:clamp(3.5rem,11vw,8rem) 0 clamp(3rem,8vw,6rem)}
+.hero .who{color:var(--muted);font-size:.95rem;margin-bottom:1.6rem}
+h1{font:300 clamp(2.5rem,7.4vw,5.4rem)/1.03 var(--serif);letter-spacing:-.03em;max-width:15ch}
+.hero .lead{margin-top:2rem;max-width:46ch;font-size:clamp(1.05rem,2.2vw,1.2rem);color:var(--muted)}
+.hero .lead strong{color:var(--ink);font-weight:500}
+.links{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;margin-top:2rem}
+.links a{font-weight:500;font-size:.95rem;padding:.35rem 0;border-bottom:1px solid var(--ink);text-decoration:none;transition:color .2s,border-color .2s}
+.links a:hover{color:var(--accent);border-color:var(--accent)}
+.hero .wrap>*{animation:in .8s ease both}
+.hero .wrap>*:nth-child(2){animation-delay:.08s}.hero .wrap>*:nth-child(3){animation-delay:.16s}.hero .wrap>*:nth-child(4){animation-delay:.24s}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+
+/* sections */
+section{border-top:1px solid var(--line);padding:clamp(3rem,7vw,5.5rem) 0}
+.grid{display:grid;gap:1.8rem}
+h2{font:400 clamp(1.5rem,3vw,1.9rem)/1.15 var(--serif);letter-spacing:-.02em}
+@media(min-width:860px){
+  .grid{grid-template-columns:240px 1fr;gap:3rem}
+  .grid>h2{position:sticky;top:5.5rem;align-self:start}
+}
+.prose p{max-width:58ch}.prose p+p{margin-top:1rem}
+.prose .big{font:300 clamp(1.4rem,3vw,1.9rem)/1.3 var(--serif);letter-spacing:-.015em;max-width:30ch;margin-bottom:1.6rem}
+dl.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.2rem 2rem;margin-top:2.4rem;padding-top:1.6rem;border-top:1px solid var(--line)}
+dl.facts dt{font-size:.8rem;color:var(--muted)}dl.facts dd{font-weight:500;font-size:.95rem}
+
+/* projects */
+.proj{display:grid;gap:.6rem 2rem;padding:1.7rem 0;border-top:1px solid var(--line)}
+.proj:first-child{border-top:0;padding-top:0}
+.proj h3{font:400 1.45rem/1.2 var(--serif);letter-spacing:-.015em}
+.proj .yr{font-size:.85rem;color:var(--muted);margin-top:.2rem}
+.proj p{max-width:60ch;color:var(--muted)}
+.proj .tech{font-size:.85rem;margin-top:.7rem}
+.proj .ln{display:flex;gap:1.2rem;margin-top:.8rem;font-size:.9rem;font-weight:500}
+.proj .ln a{text-underline-offset:4px;text-decoration-thickness:1px}
+.proj .ln a:hover{color:var(--accent)}
+.proj.lead h3{font-size:clamp(1.9rem,4vw,2.6rem);font-weight:300;letter-spacing:-.025em}
+.proj.lead p{color:var(--ink);font-size:1.08rem}
+@media(min-width:700px){.proj{grid-template-columns:200px 1fr}}
+.also{margin-top:1.8rem;padding-top:1.4rem;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;max-width:62ch}
+
+/* skills */
+.sk{display:grid;gap:.2rem 2rem;padding:1rem 0;border-top:1px solid var(--line)}
+.sk:first-child{border-top:0;padding-top:0}
+.sk dt{font-weight:500}.sk dd{color:var(--muted)}
+@media(min-width:700px){.sk{grid-template-columns:200px 1fr}}
+
+/* timeline */
+.tl{list-style:none}
+.tl li{display:grid;gap:.15rem 2rem;padding:1.15rem 0;border-top:1px solid var(--line)}
+.tl li:first-child{border-top:0;padding-top:0}
+.tl time{font-size:.88rem;color:var(--muted)}
+.tl h3{font:500 1.05rem/1.35 var(--sans)}
+.tl p{color:var(--muted);font-size:.93rem;max-width:56ch}
+@media(min-width:700px){.tl li{grid-template-columns:200px 1fr}.tl li>div{grid-column:2}}
+
+/* certs */
+.cg{margin-bottom:1.8rem}.cg h3{font:500 .95rem var(--sans);margin-bottom:.4rem}
+.cg ul{list-style:none}
+.cg li{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0;border-top:1px solid var(--line);font-size:.93rem}
+.cg li span{color:var(--muted);white-space:nowrap;font-size:.85rem}
+.cg li small{display:block;color:var(--muted);font-size:.82rem}
+.cg a{text-underline-offset:4px;text-decoration-thickness:1px}.cg a:hover{color:var(--accent)}
+
+/* contact */
+.mail{font:300 clamp(1.5rem,5.4vw,3.2rem)/1.15 var(--serif);letter-spacing:-.02em;text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:.2rem;word-break:break-word;transition:color .2s,border-color .2s}
+.mail:hover{color:var(--accent);border-color:var(--accent)}
+.contact p{color:var(--muted);max-width:46ch;margin-bottom:1.6rem}
+.contact ul{list-style:none;margin-top:2rem;display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;font-size:.93rem}
+.contact ul a{text-underline-offset:4px}
+
+footer{border-top:1px solid var(--line);padding:1.8rem 0 5rem;color:var(--muted);font-size:.85rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem}
+
+/* robo */
+#robo{position:fixed;right:max(1rem,env(safe-area-inset-right,0px));bottom:max(1rem,env(safe-area-inset-bottom,0px));z-index:15;display:flex;flex-direction:column;align-items:flex-end;gap:.5rem}
+#robo[hidden]{display:none}
+.rb-say{background:var(--ink);color:var(--paper);font-size:.82rem;line-height:1.4;padding:.55rem .8rem;border-radius:3px;max-width:15rem;opacity:0;transform:translateY(4px);transition:opacity .25s,transform .25s;pointer-events:none}
+.rb-say.on{opacity:1;transform:none;pointer-events:auto}
+.rb-row{display:flex;align-items:flex-end;gap:.3rem}
+.rb-x{width:1.5rem;height:1.5rem;border:1px solid var(--line);background:var(--paper);color:var(--muted);border-radius:50%;font-size:.8rem;line-height:1;cursor:pointer;opacity:.0;transition:opacity .2s}
+#robo:hover .rb-x,.rb-x:focus-visible{opacity:1}
+@media(hover:none){.rb-x{opacity:.8}}
+.rb-btn{background:none;border:0;cursor:pointer;width:52px;height:56px;padding:0;color:var(--ink)}
+.rb-btn svg{width:100%;height:100%;overflow:visible;animation:bob 5s ease-in-out infinite}
+.rb-btn:active svg{transform:scale(.94)}
+.rb-eye{transform-box:fill-box;transform-origin:center;animation:blink 6s infinite}
+.rb-btn.hop svg{animation:hop .5s ease}
+@keyframes bob{50%{transform:translateY(-2px)}}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+@keyframes hop{40%{transform:translateY(-8px)}}
+@media(max-width:640px){.rb-btn{width:42px;height:46px}}
+
+@media(max-width:700px){
+  #menu{display:block}
+  nav{position:absolute;top:100%;left:0;right:0;background:var(--paper);border-bottom:1px solid var(--line);display:none;padding:.3rem var(--pad) .8rem}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0}
+  nav a{display:block;padding:.75rem 0;border-top:1px solid var(--line);font-size:1rem}
+  nav li:first-child a{border-top:0}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="mark" href="#top">Midhun Raj M</a>
+    <nav id="nav" aria-label="Primary">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <p class="who">Midhun Raj M, BCA student in Mangaluru</p>
+    <h1>I build the tools I wish existed, then try to break them.</h1>
+    <p class="lead"><strong>Security, cloud and the automation in between.</strong> I study AWS Cloud, Data Analytics and AI at Srinivas University, and I’m looking for a security internship.</p>
+    <div class="links">
+      <a href="#projects">See the projects</a>
+      <a href="#contact">Get in touch</a>
+      <a href="midhun-raj-m-profile.pdf" download>Download résumé</a>
+    </div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap grid">
+    <h2>About</h2>
+    <div class="prose">
+      <p class="big">I got into security by asking how someone would break whatever I was using. Then the systems moved to the cloud, and I followed.</p>
+      <p>My degree specialises in AWS Cloud, Data Analytics and AI. Outside class I run wireless labs on Kali, hunt exposed assets with Google dorks, and write the tooling that automates the dull parts of recon.</p>
+      <p>I also ship things people use: a phone that works as a remote for a Windows PC, a call bell for hospitality counters that runs as a web app, a gesture-controlled mouse. Reading about an attack surface is not the same as building one.</p>
+      <dl class="facts">
+        <div><dt>Studying</dt><dd>BCA, Srinivas University</dd></div>
+        <div><dt>Graduating</dt><dd>August 2027</dd></div>
+        <div><dt>Learning now</dt><dd>OWASP Top 10, AWS IAM, buffer overflows</dd></div>
+        <div><dt>Languages</dt><dd>Malayalam, English, Tamil, Hindi, Kannada</dd></div>
+        <div><dt>From</dt><dd>Kannur, now Mangaluru</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap grid">
+    <h2>Selected projects</h2>
+    <div>
+      <article class="proj lead">
+        <div><h3>AirGap Connect</h3><p class="yr">v2.0.0, 2026</p></div>
+        <div>
+          <p>Turns a phone into a remote for a Windows PC: trackpad, keyboard, media controls, presentation laser, power and clipboard, all over local Wi-Fi. A Flask receiver serves a PWA, you pair by QR code, and there are no accounts or cloud.</p>
+          <p class="tech">Python, Flask, PWA, pyautogui</p>
+          <div class="ln"><a href="https://github.com/miidhunraj/AirGap_V2" target="_blank" rel="noopener">Repository</a></div>
+        </div>
+      </article>
+      <article class="proj">
+        <div><h3>Wayfinder AI</h3><p class="yr">Hackathon 1.0, 2026</p></div>
+        <div>
+          <p>Built for hackathon problem statement 4.1. Simulates a travel disruption, matches it to affected bookings, and ranks recovery options against budget and delay limits using deterministic scoring.</p>
+          <p class="tech">Python, Flask</p>
+          <div class="ln"><a href="https://wayfinde-ai.onrender.com" target="_blank" rel="noopener">Live site</a></div>
+        </div>
+      </article>
+      <article class="proj">
+        <div><h3>GDork</h3><p class="yr">Recon, 2026</p></div>
+        <div>
+          <p>A command-line tool that automates Google dorking. It ships 80+ dorks across six categories, locks onto a target, rotates user agents, jitters its rate limits, and exports results to JSON or text.</p>
+          <p class="tech">Python, rich, BeautifulSoup</p>
+          <div class="ln"><a href="https://github.com/miidhunraj/GDork" target="_blank" rel="noopener">Repository</a></div>
+        </div>
+      </article>
+      <article class="proj">
+        <div><h3>M1D WiFi Toolkit</h3><p class="yr">Wireless, 2026</p></div>
+        <div>
+          <p>A menu-driven wireless testing toolkit for Kali and Termux covering monitor mode, MAC spoofing, handshake and PMKID capture, hashcat cracking and WPS.</p>
+          <p class="tech">Bash, aircrack-ng, hashcat</p>
+          <div class="ln"><a href="https://github.com/miidhunraj/m1d-wifitools" target="_blank" rel="noopener">Repository</a></div>
+        </div>
+      </article>
+      <article class="proj">
+        <div><h3>Call Bell 2.0</h3><p class="yr">Hospitality, 2026</p></div>
+        <div>
+          <p>A service bell for counter tablets. A kiosk screen rings a paired handset over a server-sent event stream with ntfy push as backup. Pairs by QR code and keeps an offline shell.</p>
+          <p class="tech">PWA, SSE, ntfy</p>
+          <div class="ln"><a href="https://miidhunraj.github.io/bell/" target="_blank" rel="noopener">Live site</a></div>
+        </div>
+      </article>
+      <article class="proj">
+        <div><h3>Air-Gap</h3><p class="yr">Computer vision, 2026</p></div>
+        <div>
+          <p>A webcam gesture mouse. MediaPipe tracks 21 hand landmarks and PyAutoGUI turns them into cursor movement, clicks and scrolling.</p>
+          <p class="tech">Python, OpenCV, MediaPipe</p>
+          <div class="ln"><a href="https://github.com/miidhunraj/Air-Gap" target="_blank" rel="noopener">Repository</a></div>
+        </div>
+      </article>
+      <article class="proj">
+        <div><h3>Easy-Pluck</h3><p class="yr">Utility, 2025</p></div>
+        <div>
+          <p>Moves files between devices on the same network. Run it on one, scan the QR code from another, and transfer at local speed with no cable and no upload.</p>
+          <p class="tech">Python, Flask, qrcode</p>
+          <div class="ln"><a href="https://github.com/miidhunraj/Easy-Pluck" target="_blank" rel="noopener">Repository</a></div>
+        </div>
+      </article>
+      <p class="also">Also on <a href="https://github.com/miidhunraj?tab=repositories" target="_blank" rel="noopener">GitHub</a>: Py-Cast (local streaming server), SSTM-down (Windows crash simulator), insta-osint-bot (Telegram OSINT), harmonium, quiz, itfest and battleax.</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap grid">
+    <h2>Skills</h2>
+    <dl>
+      <div class="sk"><dt>Security</dt><dd>Kali Linux, Nmap, Burp Suite, Metasploit, Wireshark, aircrack-ng, hashcat, OSINT</dd></div>
+      <div class="sk"><dt>Cloud</dt><dd>AWS (IAM, S3), Google Cloud, Oracle Cloud, Azure, Cloudflare</dd></div>
+      <div class="sk"><dt>Languages</dt><dd>Python, JavaScript, C, C++, Java, PHP, Bash, PowerShell</dd></div>
+      <div class="sk"><dt>Vision and data</dt><dd>OpenCV, MediaPipe, NumPy, Pandas, SciPy</dd></div>
+      <div class="sk"><dt>Web and systems</dt><dd>Flask, Django, React, HTML and CSS, Linux, Git, Docker, Figma</dd></div>
+      <div class="sk"><dt>Also</dt><dd>Technical writing, README documentation, event organisation</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap grid">
+    <h2>Experience and achievements</h2>
+    <ol class="tl">
+      <li><time>2026</time><div><h3>Released AirGap v2.0.0</h3><p>Public release with a documented compatibility matrix and an install verifier.</p></div></li>
+      <li><time>February 2026</time><div><h3>Organiser, Placement Simulation Program</h3><p>Srinivas University. Designed and ran mock placement rounds covering aptitude, technical screening, communication and interview readiness.</p></div></li>
+      <li><time>January 2026</time><div><h3>Second place, Hackathon 1.0</h3><p>Department of MCA, Srinivas University. A timed, judged build against other student teams, delivered as a working prototype.</p></div></li>
+      <li><time>August 2024</time><div><h3>Began BCA at Srinivas University</h3><p>Specialising in AWS Cloud, Data Analytics and AI. Expected graduation August 2027.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="certifications">
+  <div class="wrap grid">
+    <h2>Certifications</h2>
+    <div>
+      <div class="cg"><h3>Cloud</h3><ul>
+        <li><div><a href="https://i.ibb.co/Sw7TcmNP/Aws.jpg" target="_blank" rel="noopener">Introduction to AWS Cloud: Builder Labs Learning Plan</a><small>AWS Training Online</small></div><span>2026</span></li>
+        <li><div>Store, Process and Manage Data on Google Cloud, CLI<small>Google Cloud</small></div><span>2024</span></li>
+      </ul></div>
+      <div class="cg"><h3>AI</h3><ul>
+        <li><div><a href="https://i.ibb.co/hxTHBgh4/oracle.jpg" target="_blank" rel="noopener">Oracle Cloud Infrastructure 2025 Certified Generative AI Professional</a><small>Oracle</small></div><span>2025</span></li>
+        <li><div>Build Real World AI Apps with Gemini and Imagen<small>Google Cloud</small></div><span>2024</span></li>
+        <li><div>Analyze Sentiment with Natural Language API<small>Google Cloud</small></div><span>2024</span></li>
+      </ul></div>
+      <div class="cg"><h3>Security</h3><ul>
+        <li><div><a href="https://i.ibb.co/MyLRChdP/CS.jpg" target="_blank" rel="noopener">Introduction to Cyber Security</a><small>Simplilearn</small></div><span>2025</span></li>
+        <li><div><a href="https://i.ibb.co/tptcR6kD/Cloud-Security.jpg" target="_blank" rel="noopener">Introduction to Cloud Security</a><small>Simplilearn</small></div><span>2025</span></li>
+      </ul></div>
+      <div class="cg"><h3>Programming</h3><ul>
+        <li><div><a href="https://i.ibb.co/tpVFQhvz/java.jpg" target="_blank" rel="noopener">JavaScript Algorithms and Data Structures</a><small>freeCodeCamp</small></div><span>2025</span></li>
+        <li><div><a href="https://i.ibb.co/rR4m8yNj/c.jpg" target="_blank" rel="noopener">C++ Programming for Beginners</a><small>Infosys Springboard</small></div><span>2025</span></li>
+        <li><div><a href="https://i.ibb.co/YTjhKQ4X/C.jpg" target="_blank" rel="noopener">Programming in C</a><small>Infosys Springboard</small></div><span>2024</span></li>
+      </ul></div>
+      <div class="cg"><h3>Professional</h3><ul>
+        <li><div><a href="https://i.ibb.co/yc5tyLLZ/Project-Management-Foundation.jpg" target="_blank" rel="noopener">Project Management Foundations</a><small>Project Management Institute</small></div><span>2025</span></li>
+        <li><div><a href="https://i.ibb.co/0y1vfthp/TCS.jpg" target="_blank" rel="noopener">TCS iON Career Edge, IT Primer</a><small>TCS iON</small></div><span>2025</span></li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap grid">
+    <h2>Contact</h2>
+    <div>
+      <p>If your team works on security or cloud and wants someone who already builds, write to me.</p>
+      <a class="mail" href="mailto:miidhunraj@gmail.com">miidhunraj@gmail.com</a>
+      <ul>
+        <li><a href="https://github.com/miidhunraj" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/midhunraj06" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://instagram.com/miidhunee" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Midhun Raj M. Mangaluru, India.</span>
+    <a href="#top">Back to top</a>
+  </div>
+</footer>
+
+<!-- Robo: self-contained companion. Edit LINES or the SVG without touching anything else. -->
+<aside id="robo" aria-label="Robo, site companion">
+  <div class="rb-say" id="rb-say" role="status" aria-live="polite"></div>
+  <div class="rb-row">
+    <button class="rb-x" id="rb-x" aria-label="Hide Robo">×</button>
+    <button class="rb-btn" id="rb-btn" aria-label="Say hi to Robo">
+      <svg viewBox="0 0 52 56" aria-hidden="true">
+        <line x1="26" y1="4" x2="26" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="26" cy="4" r="3" fill="var(--accent)"/>
+        <rect x="6" y="12" width="40" height="30" rx="9" fill="currentColor"/>
+        <rect x="2" y="23" width="4" height="8" rx="2" fill="currentColor"/>
+        <rect x="46" y="23" width="4" height="8" rx="2" fill="currentColor"/>
+        <rect class="rb-eye" x="15" y="22" width="6" height="10" rx="3" fill="var(--paper)"/>
+        <rect class="rb-eye" x="31" y="22" width="6" height="10" rx="3" fill="var(--paper)"/>
+        <rect x="14" y="44" width="24" height="8" rx="4" fill="currentColor"/>
+      </svg>
+    </button>
+  </div>
+</aside>
+
+<script>
+(() => {
+  const $ = s => document.querySelector(s);
+  $('#yr').textContent = new Date().getFullYear();
+
+  const nav = $('#nav'), menu = $('#menu');
+  menu.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    menu.setAttribute('aria-expanded', open);
+  });
+  nav.addEventListener('click', e => { if (e.target.closest('a')) { nav.classList.remove('open'); menu.setAttribute('aria-expanded', false); } });
+
+  /* Robo */
+  const Robo = (() => {
+    const LINES = [
+      'Hi, I’m Robo. I keep an eye on the site.',
+      'Midhun built everything here by hand. No framework.',
+      'Most of these projects started with a task that annoyed him.',
+      'The résumé is up top if you’re short on time.',
+      'Nothing here phones home. I checked.'
+    ];
+    const root = $('#robo'), say = $('#rb-say'), btn = $('#rb-btn');
+    let i = 0, timer, key = 'robo-hidden';
+    const store = {
+      get: () => { try { return sessionStorage.getItem(key); } catch (e) { return null; } },
+      set: () => { try { sessionStorage.setItem(key, '1'); } catch (e) {} }
+    };
+    const show = text => {
+      say.textContent = text; say.classList.add('on');
+      clearTimeout(timer); timer = setTimeout(() => say.classList.remove('on'), 4500);
+    };
+    btn.addEventListener('click', () => {
+      btn.classList.remove('hop'); void btn.offsetWidth; btn.classList.add('hop');
+      show(LINES[i++ % LINES.length]);
+    });
+    $('#rb-x').addEventListener('click', () => { root.hidden = true; store.set(); });
+    if (store.get()) { root.hidden = true; }
+    else setTimeout(() => show(LINES[i++]), 1600);
+  })();
+})();
+</script>
+</body>
+</html>
