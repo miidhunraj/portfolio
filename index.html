@@ -3,21 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Midhun Raj M — Security, cloud and AI</title>
+<title>Midhun Raj</title>
 <meta name="description" content="Midhun Raj M, BCA student at Srinivas University, Mangaluru. AirGap, GDork, M1D WiFi Toolkit. Second place at Hackathon 1.0. Looking for a security internship.">
-<meta name="theme-color" content="#f6f4ef">
+<meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#f6f4ef;--ink:#1c1b19;--muted:#6c6860;--line:#dcd7cc;--accent:#35553f;
+  --paper:#ffffff;--ink:#242629;--muted:#6e7176;--line:#e2e4e7;--accent:#555a60;
   --serif:"Newsreader",Georgia,serif;--sans:"Hanken Grotesk",system-ui,sans-serif;
   --pad:clamp(1.25rem,5vw,3rem);
   color-scheme:light;
 }
 @media(prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){--paper:#171614;--ink:#ece8df;--muted:#9a958a;--line:#33312c;--accent:#9dbba5;color-scheme:dark}
+  :root:not([data-theme="light"]){--paper:#191a1c;--ink:#f2f3f4;--muted:#a1a4a8;--line:#37393d;--accent:#d0d2d5;color-scheme:dark}
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
@@ -77,6 +77,19 @@ dl.facts dt{font-size:.8rem;color:var(--muted)}dl.facts dd{font-weight:500;font-
 @media(min-width:700px){.proj{grid-template-columns:200px 1fr}}
 .also{margin-top:1.8rem;padding-top:1.4rem;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem;max-width:62ch}
 
+/* security */
+.rules{list-style:none;margin:1.4rem 0 0;max-width:58ch}
+.rules li{padding:.6rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+.rules li strong{color:var(--ink);font-weight:500}
+.chk{margin-top:2.6rem;padding-top:1.6rem;border-top:1px solid var(--line);max-width:34rem}
+.chk h3{font:400 1.3rem/1.2 var(--serif);letter-spacing:-.015em}
+.chk>p{color:var(--muted);font-size:.93rem;margin:.4rem 0 1rem}
+.chk label{display:block;font-size:.85rem;color:var(--muted);margin-bottom:.3rem}
+.chk input{width:100%;font:inherit;font-size:1rem;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:2px;padding:.7rem .8rem}
+.chk input:focus{outline:none;border-color:var(--accent)}
+.chk output{display:block;margin-top:.9rem;font-size:.93rem;min-height:3.2em}
+.chk .bar{height:3px;background:var(--line);margin-top:.9rem}
+.chk .bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
 /* skills */
 .sk{display:grid;gap:.2rem 2rem;padding:1rem 0;border-top:1px solid var(--line)}
 .sk:first-child{border-top:0;padding-top:0}
@@ -137,6 +150,39 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem
   nav a{display:block;padding:.75rem 0;border-top:1px solid var(--line);font-size:1rem}
   nav li:first-child a{border-top:0}
 }
+/* robo panel and moods */
+#robo [hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.rb-say{display:flex;gap:.6rem;align-items:flex-start}
+.rb-say button{background:none;border:0;color:inherit;opacity:.7;cursor:pointer;padding:0 .2rem;font-size:1rem;line-height:1}
+.rb-panel{width:min(21rem,calc(100vw - 2rem));background:var(--paper);border:1px solid var(--line);border-radius:3px;display:flex;flex-direction:column;max-height:min(68vh,28rem);font-size:.88rem}
+.rb-h{display:flex;justify-content:space-between;align-items:center;padding:.2rem .5rem .2rem .8rem;border-bottom:1px solid var(--line);font:500 1rem var(--serif)}
+.ib{background:none;border:0;color:var(--muted);font:400 .82rem var(--sans);cursor:pointer;padding:.65rem .5rem;min-height:40px}
+.ib:hover{color:var(--ink)}
+.rb-set{display:grid;gap:.5rem;padding:.7rem .8rem;border-bottom:1px solid var(--line)}
+.rb-set label{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.rb-set select{font:inherit;background:var(--paper);color:var(--ink);border:1px solid var(--line);padding:.25rem}
+.rb-set .ib{justify-self:start;padding-left:0;text-decoration:underline}
+.rb-log{overflow:auto;padding:.7rem .8rem;display:flex;flex-direction:column;gap:.7rem;flex:1;min-height:5rem}
+.m{max-width:92%;line-height:1.45}
+.m.me{align-self:flex-end;background:var(--ink);color:var(--paper);padding:.4rem .65rem;border-radius:3px}
+.m .acts{display:flex;flex-wrap:wrap;gap:.2rem 1rem;margin-top:.3rem}
+.m .acts a,.m .acts button{font:500 .84rem var(--sans);color:var(--ink);background:none;border:0;border-bottom:1px solid var(--ink);padding:.3rem 0;cursor:pointer;text-decoration:none}
+.rb-chips{display:flex;flex-wrap:wrap;gap:.35rem;padding:0 .8rem .7rem}
+.rb-chips button{font:400 .8rem var(--sans);color:var(--muted);background:none;border:1px solid var(--line);border-radius:99px;padding:.45rem .75rem;cursor:pointer}
+.rb-chips button:hover{color:var(--ink);border-color:var(--ink)}
+.rb-f{display:flex;border-top:1px solid var(--line)}
+.rb-f input{flex:1;min-width:0;font:inherit;font-size:16px;color:var(--ink);background:transparent;border:0;padding:.75rem .8rem}
+.rb-f input:focus{outline:none}
+.rb-f button{background:none;border:0;border-left:1px solid var(--line);color:var(--ink);font:500 .85rem var(--sans);padding:0 1rem;cursor:pointer}
+#robo[data-s=happy] .rb-eye{animation:none;transform:scaleY(.4)}
+#robo[data-s=excited] .rb-eye{animation:none;transform:scaleY(.4)}
+#robo[data-s=excited] .rb-btn svg{animation:hop .5s ease 2}
+#robo[data-s=sleepy] .rb-eye{animation:none;transform:scaleY(.08)}
+#robo[data-s=thinking] .rb-eye{animation:none;transform:translate(3px,-3px)}
+#robo[data-s=curious] .rb-btn svg{animation:none;transform:rotate(-6deg)}
+#robo.mini .rb-btn{width:30px;height:33px}
+#robo.calm *{animation:none!important;transition:none!important}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
@@ -152,6 +198,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem
       <ul>
         <li><a href="#about">About</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#security">Security</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#certifications">Certifications</a></li>
@@ -165,13 +212,13 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem
 <main id="top">
 <div class="hero">
   <div class="wrap">
-    <p class="who">Midhun Raj M, BCA student in Mangaluru</p>
+    <p class="who">Midhun Raj, BCA student in Mangaluru</p>
     <h1>I build the tools I wish existed, then try to break them.</h1>
     <p class="lead"><strong>Security, cloud and the automation in between.</strong> I study AWS Cloud, Data Analytics and AI at Srinivas University, and I’m looking for a security internship.</p>
     <div class="links">
       <a href="#projects">See the projects</a>
-      <a href="#contact">Get in touch</a>
-      <a href="https://drive.google.com/file/d/1DCaiMilWLjtbDk0xSbrsrizg5qAFR_S4/view?usp=sharing" download>Download résumé</a>
+      <a href="#contact">Get in touch</a> 
+      <a href="https://drive.google.com/file/d/1DCaiMilWLjtbDk0xSbrsrizg5qAFR_S4/" target="_blank" rel="noopener" download>Download résumé</a>
     </div>
   </div>
 </div>
@@ -181,14 +228,14 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem
     <h2>About</h2>
     <div class="prose">
       <p class="big">I got into security by asking how someone would break whatever I was using. Then the systems moved to the cloud, and I followed.</p>
-      <p>My degree specialises in AWS Cloud, Data Analytics and AI. Outside class I run wireless labs on Kali, hunt exposed assets with Google dorks, and write the tooling that automates the dull parts of recon.</p>
-      <p>I also ship things people use: a phone that works as a remote for a Windows PC, a call bell for hospitality counters that runs as a web app, a gesture-controlled mouse. Reading about an attack surface is not the same as building one.</p>
+      <p>My degree specialises in AWS Cloud, Data Analytics and AI. Outside class I work on Kali Linux, run wireless security tests in authorised lab environments, and automate OSINT and reconnaissance in Python. I’m also learning web application security through the OWASP Top 10, and cloud security through AWS IAM.</p>
+      <p>I like understanding how systems work so I can see how they might be secured. Alongside the security work I build real software: a phone that works as a remote for a Windows PC, a call bell for hospitality counters that runs as a web app, and a gesture-controlled mouse.</p>
       <dl class="facts">
-        <div><dt>Studying</dt><dd>BCA, Srinivas University ICIS</dd></div>
+        <div><dt>Studying</dt><dd>BCA, Srinivas University</dd></div>
         <div><dt>Graduating</dt><dd>August 2027</dd></div>
         <div><dt>Learning now</dt><dd>OWASP Top 10, AWS IAM, buffer overflows</dd></div>
         <div><dt>Languages</dt><dd>Malayalam, English, Tamil, Hindi, Kannada</dd></div>
-        <div><dt>From</dt><dd>Kerala, now Mangaluru</dd></div>
+        <div><dt>From</dt><dd>Kannur, now Mangaluru</dd></div>
       </dl>
     </div>
   </div>
@@ -201,7 +248,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem
       <article class="proj lead">
         <div><h3>AirGap Connect</h3><p class="yr">v2.0.0, 2026</p></div>
         <div>
-          <p>Turns a phone into a remote for a Windows PC: trackpad, keyboard, media controls, presentation laser, power and clipboard, all over local Wi-Fi. A Flask receiver serves a PWA, you pair by QR code, and there are no accounts or cloud.</p>
+          <p>Turns a phone into a remote for a Windows PC: trackpad, keyboard, media controls, presentation laser, power and clipboard, all over local Wi-Fi. It is local-first by design: a Flask receiver serves a PWA, devices pair by QR code, and there are no accounts or cloud.</p>
           <p class="tech">Python, Flask, PWA, pyautogui</p>
           <div class="ln"><a href="https://github.com/miidhunraj/AirGap_V2" target="_blank" rel="noopener">Repository</a></div>
         </div>
@@ -217,7 +264,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem
       <article class="proj">
         <div><h3>GDork</h3><p class="yr">Recon, 2026</p></div>
         <div>
-          <p>A command-line tool that automates Google dorking. It ships 80+ dorks across six categories, locks onto a target, rotates user agents, jitters its rate limits, and exports results to JSON or text.</p>
+          <p>A Python reconnaissance automation utility for authorised security research. It ships 80+ Google dorks across six categories, locks onto a target, rotates user agents, jitters its rate limits, and exports results to JSON or text.</p>
           <p class="tech">Python, rich, BeautifulSoup</p>
           <div class="ln"><a href="https://github.com/miidhunraj/GDork" target="_blank" rel="noopener">Repository</a></div>
         </div>
@@ -225,7 +272,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem
       <article class="proj">
         <div><h3>M1D WiFi Toolkit</h3><p class="yr">Wireless, 2026</p></div>
         <div>
-          <p>A menu-driven wireless testing toolkit for Kali and Termux covering monitor mode, MAC spoofing, handshake and PMKID capture, hashcat cracking and WPS.</p>
+          <p>An educational, menu-driven wireless security testing toolkit for Kali Linux and Termux, meant for authorised networks only. It covers interface preparation, MAC spoofing, handshake and PMKID capture, hashcat cracking and WPS testing.</p>
           <p class="tech">Bash, aircrack-ng, hashcat</p>
           <div class="ln"><a href="https://github.com/miidhunraj/m1d-wifitools" target="_blank" rel="noopener">Repository</a></div>
         </div>
@@ -259,15 +306,43 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem
   </div>
 </section>
 
+<section id="security">
+  <div class="wrap grid">
+    <h2>Security practice</h2>
+    <div>
+      <div class="prose"><p class="big">Ethical hacking is the same skill set as attacking, with permission and a report at the end.</p></div>
+      <dl>
+        <div class="sk"><dt>1. Recon</dt><dd>Map what is exposed before touching anything. Google dorks, OSINT and passive discovery, automated in GDork.</dd></div>
+        <div class="sk"><dt>2. Enumerate</dt><dd>Find services and weak points with Nmap, Wireshark and Burp Suite, and on wireless targets with aircrack-ng.</dd></div>
+        <div class="sk"><dt>3. Test</dt><dd>Prove the weakness is real with Metasploit or hashcat, in a lab I own, and stop there.</dd></div>
+        <div class="sk"><dt>4. Report</dt><dd>Write down exactly how it was found and how to fix it. The documentation is the deliverable.</dd></div>
+      </dl>
+      <ul class="rules">
+        <li><strong>Scope first.</strong> I test only systems I own or have written permission to test.</li>
+        <li><strong>Minimal footprint.</strong> No data is kept, and nothing is changed beyond what proves the point.</li>
+        <li><strong>Disclose responsibly.</strong> Findings go to the owner before anyone else.</li>
+      </ul>
+      <div class="chk">
+        <h3>Password strength check</h3>
+        <p>A quick entropy estimate that runs in your browser. Nothing is sent or stored.</p>
+        <label for="pw">Try a password</label>
+        <input id="pw" type="password" autocomplete="off" spellcheck="false">
+        <div class="bar" aria-hidden="true"><i id="pwbar"></i></div>
+        <output id="pwout" for="pw" aria-live="polite">Type to see an estimate.</output>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="skills">
   <div class="wrap grid">
     <h2>Skills</h2>
     <dl>
-      <div class="sk"><dt>Security</dt><dd>Kali Linux, Nmap, Burp Suite, Metasploit, Wireshark, aircrack-ng, hashcat, OSINT</dd></div>
-      <div class="sk"><dt>Cloud</dt><dd>AWS (IAM, S3), Google Cloud, Oracle Cloud, Azure, Cloudflare</dd></div>
-      <div class="sk"><dt>Languages</dt><dd>Python, JavaScript, C, C++, Java, PHP, Bash, PowerShell</dd></div>
-      <div class="sk"><dt>Vision and data</dt><dd>OpenCV, MediaPipe, NumPy, Pandas, SciPy</dd></div>
-      <div class="sk"><dt>Web and systems</dt><dd>Flask, Django, React, HTML and CSS, Linux, Git, Docker, Figma</dd></div>
+      <div class="sk"><dt>Cyber Security and ethical hacking</dt><dd>Kali Linux, Nmap, Burp Suite, Metasploit, Wireshark, Aircrack-ng, Hashcat, OSINT, wireless security testing, vulnerability assessment fundamentals</dd></div>
+      <div class="sk"><dt>Cloud and infrastructure</dt><dd>AWS IAM, AWS S3, Google Cloud, Oracle Cloud, Azure, Cloudflare</dd></div>
+      <div class="sk"><dt>Programming and automation</dt><dd>Python, JavaScript, C, C++, Java, PHP, Bash, PowerShell</dd></div>
+      <div class="sk"><dt>Web development and systems</dt><dd>Flask, Django, React, HTML, CSS, Linux, Git, Docker, Figma</dd></div>
+      <div class="sk"><dt>Computer vision and data</dt><dd>OpenCV, MediaPipe, NumPy, Pandas, SciPy</dd></div>
       <div class="sk"><dt>Also</dt><dd>Technical writing, README documentation, event organisation</dd></div>
     </dl>
   </div>
@@ -333,17 +408,29 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem
 
 <footer>
   <div class="wrap">
-    <span>© <span id="yr">2026</span> Midhun Raj M. Mangaluru, India.</span>
+    <span>© <span id="yr">2025</span> Midhun Raj M. Kerala, India.</span>
     <a href="#top">Back to top</a>
   </div>
 </footer>
 
 <!-- Robo: self-contained companion. Edit LINES or the SVG without touching anything else. -->
 <aside id="robo" aria-label="Robo, site companion">
-  <div class="rb-say" id="rb-say" role="status" aria-live="polite"></div>
+  <div class="rb-say" id="rb-say" role="status"><span id="rb-st"></span><button type="button" id="rb-sx" aria-label="Dismiss message">×</button></div>
+  <div class="rb-panel" id="rb-panel" role="dialog" aria-label="Ask Robo" hidden>
+    <div class="rb-h"><span>Ask Robo</span><span><button type="button" class="ib" id="rb-set-btn">Settings</button><button type="button" class="ib" id="rb-close" aria-label="Close Robo panel">Close</button></span></div>
+    <div class="rb-set" id="rb-set" hidden>
+      <label><span>Reduce animations</span><input type="checkbox" id="rb-calm"></label>
+      <label><span>Minimise Robo</span><input type="checkbox" id="rb-mini"></label>
+      <label><span>Greeting</span><select id="rb-greet"><option value="once">Once per session</option><option value="never">Never</option></select></label>
+      <button type="button" class="ib" id="rb-reset">Restore defaults</button>
+    </div>
+    <div class="rb-log" id="rb-log" role="log" aria-live="polite"></div>
+    <div class="rb-chips" id="rb-chips"></div>
+    <form class="rb-f" id="rb-form"><label class="sr" for="rb-in">Ask a question</label><input id="rb-in" maxlength="120" autocomplete="off" placeholder="Ask about Midhun"><button type="submit">Send</button></form>
+  </div>
   <div class="rb-row">
     <button class="rb-x" id="rb-x" aria-label="Hide Robo">×</button>
-    <button class="rb-btn" id="rb-btn" aria-label="Say hi to Robo">
+    <button class="rb-btn" id="rb-btn" aria-label="Open Robo" aria-expanded="false">
       <svg viewBox="0 0 52 56" aria-hidden="true">
         <line x1="26" y1="4" x2="26" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
         <circle cx="26" cy="4" r="3" fill="var(--accent)"/>
@@ -370,32 +457,202 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem
   });
   nav.addEventListener('click', e => { if (e.target.closest('a')) { nav.classList.remove('open'); menu.setAttribute('aria-expanded', false); } });
 
+  /* password estimate */
+  const pw = $('#pw'), pwo = $('#pwout'), pwb = $('#pwbar');
+  const common = ['password','123456','qwerty','letmein','admin','welcome','iloveyou','abc123','111111','passw0rd'];
+  const fmt = s => {
+    const u = [[31557600*1e3,'millennia'],[31557600,'years'],[86400,'days'],[3600,'hours'],[60,'minutes']];
+    if (s < 1) return 'less than a second';
+    if (s < 60) return Math.round(s) + ' seconds';
+    for (const [n, l] of u) if (s >= n) { const v = s / n; return (v >= 1e6 ? 'more than a million ' : Math.round(v) + ' ') + l; }
+  };
+  pw.addEventListener('input', () => {
+    const v = pw.value;
+    if (!v) { pwb.style.width = '0'; pwo.textContent = 'Type to see an estimate.'; return; }
+    if (common.some(c => v.toLowerCase().includes(c))) {
+      pwb.style.width = '8%'; pwo.textContent = 'This contains a password that appears in every cracking wordlist. Treat it as broken.'; return;
+    }
+    let pool = 0;
+    if (/[a-z]/.test(v)) pool += 26; if (/[A-Z]/.test(v)) pool += 26;
+    if (/[0-9]/.test(v)) pool += 10; if (/[^A-Za-z0-9]/.test(v)) pool += 33;
+    const bits = Math.round(v.length * Math.log2(pool));
+    const secs = Math.pow(2, bits) / 2 / 1e10;
+    const word = bits < 40 ? 'Weak' : bits < 60 ? 'Fair' : bits < 80 ? 'Strong' : 'Very strong';
+    pwb.style.width = Math.min(100, bits) + '%';
+    pwo.textContent = word + ': about ' + bits + ' bits. At ten billion guesses a second against a fast hash, expect roughly ' + fmt(secs) + '. Length matters more than symbols, and this ignores predictable patterns.';
+  });
+
   /* Robo */
   const Robo = (() => {
-    const LINES = [
-      'Hi, I’m Robo. I keep an eye on the site.',
-      'Midhun built everything here by hand. No framework.',
-      'Most of these projects started with a task that annoyed him.',
-      'The résumé is up top if you’re short on time.',
-      'Nothing here phones home. I checked.'
-    ];
-    const root = $('#robo'), say = $('#rb-say'), btn = $('#rb-btn');
-    let i = 0, timer, key = 'robo-hidden';
-    const store = {
-      get: () => { try { return sessionStorage.getItem(key); } catch (e) { return null; } },
-      set: () => { try { sessionStorage.setItem(key, '1'); } catch (e) {} }
-    };
-    const show = text => {
-      say.textContent = text; say.classList.add('on');
-      clearTimeout(timer); timer = setTimeout(() => say.classList.remove('on'), 4500);
-    };
-    btn.addEventListener('click', () => {
-      btn.classList.remove('hop'); void btn.offsetWidth; btn.classList.add('hop');
-      show(LINES[i++ % LINES.length]);
+    const root = $('#robo'), btn = $('#rb-btn'), panel = $('#rb-panel'), log = $('#rb-log'),
+      chips = $('#rb-chips'), form = $('#rb-form'), input = $('#rb-in'), say = $('#rb-say'),
+      stx = $('#rb-st'), setp = $('#rb-set');
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const safe = n => { try { return window[n]; } catch (e) { return null; } };
+    const wrap = st => ({
+      get: k => { try { return st.getItem(k); } catch (e) { return null; } },
+      put: (k, v) => { try { st.setItem(k, v); } catch (e) {} }
     });
-    $('#rb-x').addEventListener('click', () => { root.hidden = true; store.set(); });
-    if (store.get()) { root.hidden = true; }
-    else setTimeout(() => show(LINES[i++]), 1600);
+    const ls = wrap(safe('localStorage')), ss = wrap(safe('sessionStorage'));
+
+    /* settings (localStorage, preferences only) */
+    const DEF = { calm: false, greet: 'once', mini: false };
+    let cfg = { ...DEF };
+    try {
+      const s = JSON.parse(ls.get('robo-settings') || '{}');
+      cfg.calm = s.calm === true; cfg.mini = s.mini === true; cfg.greet = s.greet === 'never' ? 'never' : 'once';
+    } catch (e) {}
+    const save = () => ls.put('robo-settings', JSON.stringify(cfg));
+    const still = () => cfg.calm || reduce;
+    const apply = () => {
+      root.classList.toggle('calm', still()); root.classList.toggle('mini', cfg.mini);
+      $('#rb-calm').checked = cfg.calm; $('#rb-mini').checked = cfg.mini; $('#rb-greet').value = cfg.greet;
+    };
+
+    /* expressions and speech */
+    let tState, tSay, tSleep, isOpen = false;
+    const mood = (s, ms = 2600) => {
+      clearTimeout(tState); root.dataset.s = s;
+      if (s !== 'normal' && s !== 'sleepy') tState = setTimeout(() => { root.dataset.s = 'normal'; }, ms);
+    };
+    const hop = () => { if (still()) return; btn.classList.remove('hop'); void btn.offsetWidth; btn.classList.add('hop'); };
+    const bubble = (t, ms = 5500) => { stx.textContent = t; say.classList.add('on'); clearTimeout(tSay); tSay = setTimeout(() => say.classList.remove('on'), ms); };
+    const unsay = () => { clearTimeout(tSay); say.classList.remove('on'); };
+    const wake = () => { clearTimeout(tSleep); if (root.dataset.s === 'sleepy') mood('normal'); tSleep = setTimeout(() => mood('sleepy'), 90000); };
+
+    /* navigation */
+    const SEC = { about: 'about', project: 'projects', security: 'security', skill: 'skills', experience: 'experience', achievement: 'experience', certif: 'certifications', contact: 'contact', top: 'top' };
+    const go = id => {
+      const el = document.getElementById(id); if (!el) return;
+      el.scrollIntoView({ behavior: still() ? 'auto' : 'smooth', block: 'start' }); closePanel();
+    };
+    const norm = s => s.toLowerCase().replace('air-gap', 'gesturemouse').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+    const navCmd = n => {
+      const m = n.match(/^(?:go to|go|show me|show|open|take me to|take me|back to|scroll to|jump to)\s+(?:the )?(.+)$/);
+      if (!m) return null;
+      const key = Object.keys(SEC).find(k => m[1].split(' ').some(w => w.startsWith(k)));
+      return key ? SEC[key] : null;
+    };
+
+    /* local knowledge base: predefined answers only, nothing is sent anywhere */
+    const GH = 'https://github.com/miidhunraj/', PR = ['Show in Projects', '#projects'];
+    const KB = [
+      { k: ['internship', 'intern', 'hire', 'hiring', 'job', 'available', 'opportunit'], a: 'Yes. Midhun is looking for a security internship, ideally on a team where cloud security and ethical hacking meet real infrastructure.', l: [['Contact him', '#contact']] },
+      { k: ['gdork', 'dork'], a: 'GDork is Midhun’s Python reconnaissance automation tool for authorised security research. It includes more than 80 Google dorks across six categories, with target locking, user-agent rotation, jittered rate limits and JSON or text export.', l: [['Open repository', GH + 'GDork'], PR] },
+      { k: ['m1d', 'wifi', 'wireless', 'handshake'], a: 'M1D WiFi Toolkit is a menu-driven wireless security testing toolkit for Kali Linux and Termux, built for education and authorised networks. It uses Bash, Aircrack-ng and Hashcat for monitor mode, MAC spoofing, handshake and PMKID capture, and WPS testing.', l: [['Open repository', GH + 'm1d-wifitools'], PR] },
+      { k: ['airgap', 'air gap', 'remote', 'pwa'], a: 'AirGap Connect turns your phone into a remote for your Windows PC over local Wi-Fi. A Flask receiver serves a PWA, devices pair by QR code, and there are no accounts or cloud. It is built with Python, Flask and pyautogui.', l: [['Open repository', GH + 'AirGap_V2'], PR] },
+      { k: ['gesturemouse', 'gesture', 'mediapipe', 'webcam'], a: 'Air-Gap is a webcam gesture mouse. MediaPipe tracks 21 hand landmarks and PyAutoGUI turns them into cursor movement, clicks and scrolling.', l: [['Open repository', GH + 'Air-Gap'], PR] },
+      { k: ['wayfinder', 'travel'], a: 'Wayfinder AI was Midhun’s Hackathon 1.0 build. It simulates a travel disruption, matches it to bookings, and ranks recovery options against budget and delay limits.', l: [['Open live site', 'https://wayfinde-ai.onrender.com'], PR] },
+      { k: ['call bell', 'callbell', 'bell', 'hospitality'], a: 'Call Bell 2.0 is a service bell for counter tablets. A kiosk screen rings a paired handset over server-sent events, with ntfy push as backup.', l: [['Open live site', 'https://miidhunraj.github.io/bell/'], PR] },
+      { k: ['easy pluck', 'pluck', 'file transfer', 'transfer'], a: 'Easy-Pluck moves files between devices on the same network. Run it on one, scan the QR code from another, and transfer at local speed.', l: [['Open repository', GH + 'Easy-Pluck'], PR] },
+      { k: ['project', 'built', 'portfolio work'], a: 'Midhun has built AirGap Connect, Wayfinder AI, GDork, M1D WiFi Toolkit, Call Bell 2.0, Air-Gap and Easy-Pluck. Ask me about any of them by name.', l: [PR] },
+      { k: ['award', 'achievement', 'won', 'place', 'podium', 'hackathon'], a: 'Midhun took second place at Hackathon 1.0, run by the Department of MCA at Srinivas University, in January 2026.', l: [['Show experience', '#experience']] },
+      { k: ['tool', 'kali', 'nmap', 'burp', 'metasploit', 'wireshark', 'aircrack', 'hashcat', 'security'], a: 'For security work he uses Kali Linux, Nmap, Burp Suite, Metasploit, Wireshark, Aircrack-ng, Hashcat and OSINT techniques, in lab environments he controls.', l: [['Show skills', '#skills']] },
+      { k: ['interest', 'passion', 'focus'], a: 'Ethical hacking, wireless security testing in authorised labs, OSINT and recon automation, web application security basics, cloud IAM, and building practical Python tools.', l: [['Read about him', '#about']] },
+      { k: ['technolog', 'language', 'know', 'skill', 'stack', 'program', 'python'], a: 'Languages include Python, JavaScript, C, C++, Java, PHP, Bash and PowerShell. He also works with Flask, Django, React, Docker, AWS, Google Cloud and OpenCV.', l: [['Show skills', '#skills']] },
+      { k: ['certif', 'course', 'credential'], a: 'He holds 12 certifications, including Oracle Cloud Infrastructure 2025 Certified Generative AI Professional, an AWS Builder Labs plan, Simplilearn cyber security and cloud security, and freeCodeCamp JavaScript algorithms.', l: [['Show certifications', '#certifications']] },
+      { k: ['study', 'degree', 'bca', 'university', 'education', 'college', 'graduat'], a: 'Midhun is doing a BCA at Srinivas University in Mangaluru, specialising in AWS Cloud, Data Analytics and AI. He expects to graduate in August 2027.', l: [['Show experience', '#experience']] },
+      { k: ['contact', 'email', 'mail', 'reach', 'linkedin', 'github', 'talk to'], a: 'You can email Midhun at miidhunraj@gmail.com, or find him on LinkedIn and GitHub.', l: [['Send email', 'mailto:miidhunraj@gmail.com'], ['LinkedIn', 'https://www.linkedin.com/in/midhunraj06'], ['Show contact', '#contact']] },
+      { k: ['resume', 'cv'], a: 'The résumé is a PDF you can download from the top of the page.', l: [['Download résumé', 'midhun-raj-m-profile.pdf']] },
+      { k: ['who', 'introduce', 'midhun'], a: 'Midhun Raj M is a BCA student at Srinivas University in Mangaluru, focused on cybersecurity, cloud and AI. He builds security and automation tools in Python and is looking for a security internship.', l: [['Read about him', '#about']] }
+    ];
+    const EGG = [
+      [/sudo|rm rf|hack the planet/, 'Permission denied. Nice try, though.'],
+      [/^(hi|hello|hey)( robo)?$/, 'Hello. Ask me about Midhun’s projects, or tell me where to go.'],
+      [/robo|your name|who are you/, 'I’m Robo, Midhun’s mini companion. I only know what is on this page, and I keep nothing you type.'],
+      [/secret|easter/, 'There might be one. Try clicking me five times, quickly.'],
+      [/thank/, 'Any time.']
+    ];
+
+    const add = (who, text, acts) => {
+      const d = document.createElement('div'); d.className = 'm ' + who;
+      const p = document.createElement('p'); p.textContent = text; d.appendChild(p);
+      if (acts && acts.length) {
+        const w = document.createElement('div'); w.className = 'acts';
+        acts.forEach(([label, to]) => {
+          if (to.charAt(0) === '#') {
+            const b = document.createElement('button'); b.type = 'button'; b.textContent = label;
+            b.addEventListener('click', () => go(to.slice(1))); w.appendChild(b);
+          } else {
+            const a = document.createElement('a'); a.textContent = label; a.href = to;
+            if (to.indexOf('http') === 0) { a.target = '_blank'; a.rel = 'noopener'; }
+            if (to.slice(-4) === '.pdf') a.setAttribute('download', '');
+            w.appendChild(a);
+          }
+        });
+        d.appendChild(w);
+      }
+      log.appendChild(d); log.scrollTop = log.scrollHeight;
+    };
+
+    const ask = q => {
+      q = q.trim().slice(0, 120); if (!q) return;
+      add('me', q); mood('thinking', 900);
+      const n = norm(q);
+      setTimeout(() => {
+        const sec = navCmd(n);
+        if (sec) { add('bot', 'Taking you there.'); mood('happy'); go(sec); return; }
+        const egg = EGG.find(e => e[0].test(n));
+        if (egg) { add('bot', egg[1]); mood('happy'); return; }
+        let best = null, bs = 0;
+        KB.forEach(e => { const s = e.k.filter(k => new RegExp('(^| )' + k).test(n)).length; if (s > bs) { bs = s; best = e; } });
+        if (best) { add('bot', best.a, best.l); mood('happy'); }
+        else { add('bot', 'I’m not sure about that yet. You can contact Midhun directly.', [['Email Midhun', 'mailto:miidhunraj@gmail.com'], ['Show contact', '#contact']]); mood('curious'); }
+      }, still() ? 0 : 450);
+    };
+
+    [['Who is Midhun?', 'Who is Midhun?'], ['What is GDork?', 'What is GDork?'], ['AirGap Connect', 'Tell me about AirGap Connect'],
+     ['M1D WiFi Toolkit', 'What is M1D WiFi Toolkit?'], ['Internships?', 'Is he looking for internships?'], ['Show projects', 'Show projects'], ['Contact', 'How can I contact him?']]
+      .forEach(([label, q]) => {
+        const b = document.createElement('button'); b.type = 'button'; b.textContent = label;
+        b.addEventListener('click', () => ask(q)); chips.appendChild(b);
+      });
+
+    /* panel */
+    const openPanel = () => {
+      isOpen = true; panel.hidden = false; btn.setAttribute('aria-expanded', 'true'); unsay();
+      if (!log.children.length) add('bot', 'Hi, I’m Robo. Ask me about Midhun’s work, or tell me where to go.');
+      mood('happy'); if (matchMedia('(hover:hover)').matches) input.focus();
+    };
+    function closePanel() { isOpen = false; panel.hidden = true; setp.hidden = true; btn.setAttribute('aria-expanded', 'false'); }
+
+    let clicks = [];
+    btn.addEventListener('click', () => {
+      wake(); hop();
+      const now = Date.now(); clicks = clicks.filter(t => now - t < 2500); clicks.push(now);
+      if (clicks.length >= 5) { clicks = []; closePanel(); mood('excited', 3000); bubble('You found the secret click. Nice work.'); return; }
+      isOpen ? closePanel() : openPanel();
+    });
+    form.addEventListener('submit', e => { e.preventDefault(); ask(input.value); input.value = ''; });
+    $('#rb-close').addEventListener('click', closePanel);
+    $('#rb-sx').addEventListener('click', unsay);
+    $('#rb-x').addEventListener('click', () => { root.hidden = true; ss.put('robo-hidden', '1'); });
+    $('#rb-set-btn').addEventListener('click', () => { setp.hidden = !setp.hidden; });
+    $('#rb-calm').addEventListener('change', e => { cfg.calm = e.target.checked; save(); apply(); });
+    $('#rb-mini').addEventListener('change', e => { cfg.mini = e.target.checked; save(); apply(); });
+    $('#rb-greet').addEventListener('change', e => { cfg.greet = e.target.value === 'never' ? 'never' : 'once'; save(); });
+    $('#rb-reset').addEventListener('click', () => { cfg = { ...DEF }; save(); apply(); mood('happy'); });
+    document.addEventListener('keydown', e => { wake(); if (e.key === 'Escape') { closePanel(); unsay(); } });
+    document.addEventListener('pointerdown', wake, { passive: true });
+
+    /* start */
+    apply(); wake();
+    if (ss.get('robo-hidden')) root.hidden = true;
+    const GREET = ['Hey there. Welcome to Midhun’s portfolio.', 'Looking around? I can help you find something.', 'You can ask me about the projects.', 'Take your time. There’s plenty to explore.'];
+    if (!root.hidden && cfg.greet === 'once' && !cfg.mini && !ss.get('robo-greeted')) {
+      setTimeout(() => {
+        if (isOpen) return;
+        bubble(GREET[Math.floor(Math.random() * GREET.length)], 6000); mood('happy'); ss.put('robo-greeted', '1');
+      }, 2500);
+    }
+    const ft = document.querySelector('footer');
+    if ('IntersectionObserver' in window && ft) {
+      const o = new IntersectionObserver(es => {
+        if (!es[0].isIntersecting) return; o.disconnect();
+        if (!root.hidden && !isOpen && !cfg.mini && cfg.greet !== 'never') { mood('happy'); bubble('You made it to the footer. Thanks for reading.'); }
+      }, { threshold: .9 });
+      o.observe(ft);
+    }
   })();
 })();
 </script>
