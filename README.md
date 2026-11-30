@@ -1,32 +1,39 @@
-# 🌿 Midhun Raj | Personal Portfolio Website
+# Midhun Raj M | Personal Portfolio
 
-A clean, modern, and responsive **personal portfolio website** built using **HTML, CSS, and JavaScript** — designed to showcase my skills, education, experience, and certifications in a visually elegant layout.
+A hand-written portfolio for a cybersecurity-focused BCA student, built with plain **HTML, CSS and JavaScript**. There is no framework and no build step.
 
-## 🚀 Features
-- Smooth **AOS animations** for an interactive experience  
-- **Typed.js** dynamic typing effect on the homepage  
-- Fully **responsive design** (mobile & desktop friendly)  
-- Integrated **contact form** via Formspree  
-- Direct **Google Drive links** for resume and certificates  
+## Features
+- Editorial layout with a warm off-white palette, serif headings and one muted green accent
+- Automatic dark mode that follows the device setting
+- **Security practice** section covering the recon, enumerate, test and report method and the rules of engagement I work by
+- **Password strength check**, an in-browser entropy estimator that sends and stores nothing
+- **Robo**, a small companion that says hello once, reacts when clicked and can be hidden for the session
+- Responsive, mobile-first layout with a simple mobile menu
+- Respects `prefers-reduced-motion`
+- Direct email contact, with no form service or tracking
 
-## 🧠 Sections
-- Home  
-- About  
-- Skills  
-- Experience  
-- Education  
-- Certificates  
-- Contact  
+## Sections
+About · Projects · Security · Skills · Experience · Certifications · Contact
 
-## 🛠️ Tech Stack
-- **Frontend:** HTML5, CSS3, JavaScript  
-- **Libraries:** AOS.js, Typed.js  
-- **Hosting:** GitHub Pages  
+## Selected projects
+AirGap Connect · Wayfinder AI · GDork · M1D WiFi Toolkit · Call Bell 2.0 · Air-Gap · Easy-Pluck
 
-## 📬 Contact
-📧 [miidhunraj@gmail.com](mailto:miidhunraj@gmail.com)  
+## Tech
+- **Frontend:** HTML5, CSS3, vanilla JavaScript
+- **Fonts:** Newsreader and Hanken Grotesk via Google Fonts
+- **Dependencies:** none
+- **Hosting:** GitHub Pages
+
+## Project structure
+```
+index.html
+midhun-raj-m-profile.pdf
+README.md
+```
+
+## Run locally
+Open `index.html` in a browser. No install is needed.
+
+## Contact
+📧 [miidhunraj@gmail.com](mailto:miidhunraj@gmail.com)
 🔗 [LinkedIn](https://www.linkedin.com/in/midhunraj06) | [GitHub](https://github.com/miidhunraj)
-
----
-
-⭐ *If you like this project, consider giving it a star on GitHub!*
