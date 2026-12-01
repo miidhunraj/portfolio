@@ -409,7 +409,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem
 
 <footer>
   <div class="wrap">
-    <span>© <span id="yr">2025</span> Midhun Raj M. Kerala, India.</span>
+    <span>© <span id="yr">2024</span> Midhun Raj M. Kerala, India.</span>
     <a href="#top">Back to top</a>
   </div>
 </footer>
@@ -538,7 +538,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem
     /* local knowledge base: predefined answers only, nothing is sent anywhere */
     const GH = 'https://github.com/miidhunraj/', PR = ['Show in Projects', '#projects'];
     const KB = [
-      { k: ['internship', 'intern', 'hire', 'hiring', 'job', 'available', 'opportunit'], a: 'Yes. Midhun is looking for a security internship, ideally on a team where cloud security and ethical hacking meet real infrastructure.', l: [['Contact him', '#contact']] },
+      { k: ['internship', 'intern', 'hire', 'hiring', 'job', 'available', 'opportunit'], a: 'Yes. Midhun is looking for a cyber security internship, ideally on a team where cloud security and ethical hacking meet real infrastructure.', l: [['Contact him', '#contact']] },
       { k: ['gdork', 'dork'], a: 'GDork is Midhun’s Python reconnaissance automation tool for authorised security research. It includes more than 80 Google dorks across six categories, with target locking, user-agent rotation, jittered rate limits and JSON or text export.', l: [['Open repository', GH + 'GDork'], PR] },
       { k: ['m1d', 'wifi', 'wireless', 'handshake'], a: 'M1D WiFi Toolkit is a menu-driven wireless security testing toolkit for Kali Linux and Termux, built for education and authorised networks. It uses Bash, Aircrack-ng and Hashcat for monitor mode, MAC spoofing, handshake and PMKID capture, and WPS testing.', l: [['Open repository', GH + 'm1d-wifitools'], PR] },
       { k: ['airgap', 'air gap', 'remote', 'pwa'], a: 'AirGap Connect turns your phone into a remote for your Windows PC over local Wi-Fi. A Flask receiver serves a PWA, devices pair by QR code, and there are no accounts or cloud. It is built with Python, Flask and pyautogui.', l: [['Open repository', GH + 'AirGap_V2'], PR] },
@@ -598,7 +598,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem
         let best = null, bs = 0;
         KB.forEach(e => { const s = e.k.filter(k => new RegExp('(^| )' + k).test(n)).length; if (s > bs) { bs = s; best = e; } });
         if (best) { add('bot', best.a, best.l); mood('happy'); }
-        else { add('bot', 'I’m not sure about that yet. You can contact Midhun directly.', [['Email Midhun', 'mailto:miidhunraj@gmail.com'], ['Show contact', '#contact']]); mood('curious'); }
+        else { add('bot', 'Heyy! I’m not sure about that yet. You can contact Midhun directly.', [['Email Midhun', 'mailto:miidhunraj@gmail.com'], ['Show contact', '#contact']]); mood('curious'); }
       }, still() ? 0 : 450);
     };
 
